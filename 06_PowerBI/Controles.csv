@@ -1,0 +1,16 @@
+﻿ID;Reference;Titre;Statut;Constat;Preuve
+C01;A.5.1;Politique SSI;Conforme;—;E01
+C02;A.5.15;Règles de contrôle d’accès;Conforme;—;E02
+C03;A.5.18;Revue des droits;Partiel;NC01;E03
+C04;A.8.5;Authentification sécurisée;Partiel;NC01;E04
+C05;A.8.8;Vulnérabilités techniques;Partiel;NC03;E05
+C06;A.8.9;Configuration sécurisée;Conforme;—;E06
+C07;A.8.13;Sauvegarde et restauration;Partiel;NC02;E07
+C08;A.8.15;Journalisation;Partiel;NC04;E08
+C09;A.8.16;Surveillance;Conforme;—;E09
+C10;A.8.20;Sécurité réseau;Conforme;—;E10
+C11;A.8.24;Cryptographie;Conforme;—;E11
+C12;A.8.32;Gestion des changements;Partiel;NC07;E12
+C13;A.5.22;Suivi des fournisseurs;Non démontré;NC05;E13
+C14;A.5.34;Protection des données personnelles;Partiel;NC06;E14
+C15;A.5.30;Préparation des TIC à la continuité;Non démontré;NC02;E15

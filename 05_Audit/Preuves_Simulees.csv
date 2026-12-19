@@ -1,0 +1,76 @@
+﻿id;item;type;periode;attendu;observe;resultat;owner
+E01;POL-SSI-v1;Registre documentaire;2026-12-01;Politique approuvée et diffusée;v1 approuvée et diffusion interne déclarée (simulation);OK;RSSI
+E02;IAM-POL-v1;Politique / matrice;2026-12-01;Politique et matrice approuvées;Politique IAM et matrice présentes (simulation);OK;DSI/IAM
+E03;ADM-01;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-01;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-02;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-02;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-03;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-03;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-04;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-04;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-05;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-05;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-06;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-06;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-07;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-07;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-08;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-08;Export MFA;2026-12-18;MFA actif ou dérogation;MFA actif;OK;DSI/IAM
+E03;ADM-09;Revue trimestrielle;2026-T3;Revue documentée;Revue signée;OK;DSI/IAM
+E04;ADM-09;Export MFA;2026-12-18;MFA actif ou dérogation;"MFA inactif ; aucune dérogation";Écart;DSI/IAM
+E03;ADM-10;Revue trimestrielle;2026-T3;Revue documentée;Aucune preuve de revue;Écart;DSI/IAM
+E04;ADM-10;Export MFA;2026-12-18;MFA actif ou dérogation;"MFA inactif ; aucune dérogation";Écart;DSI/IAM
+E03;ADM-11;Revue trimestrielle;2026-T3;Revue documentée;Aucune preuve de revue;Écart;DSI/IAM
+E04;ADM-11;Export MFA;2026-12-18;MFA actif ou dérogation;"MFA inactif ; aucune dérogation";Écart;DSI/IAM
+E03;ADM-12;Revue trimestrielle;2026-T3;Revue documentée;Aucune preuve de revue;Écart;DSI/IAM
+E04;ADM-12;Export MFA;2026-12-18;MFA actif ou dérogation;"MFA inactif ; aucune dérogation";Écart;DSI/IAM
+E05;VUL-01;Suivi correctifs;2026-12-18;Critique ≤15 j ou dérogation;"7 jours ; Ouverte ; aucune dérogation";OK;DSI/Applications
+E05;VUL-02;Suivi correctifs;2026-12-18;Critique ≤15 j ou dérogation;"10 jours ; Ouverte ; aucune dérogation";OK;DSI/Applications
+E05;VUL-03;Suivi correctifs;2026-12-18;Critique ≤15 j ou dérogation;"5 jours ; Corrigée ; aucune dérogation";OK;DSI/Applications
+E05;VUL-04;Suivi correctifs;2026-12-18;Critique ≤15 j ou dérogation;"12 jours ; Corrigée ; aucune dérogation";OK;DSI/Applications
+E05;VUL-05;Suivi correctifs;2026-12-18;Critique ≤15 j ou dérogation;"21 jours ; Ouverte ; aucune dérogation";Écart;DSI/Applications
+E05;VUL-06;Suivi correctifs;2026-12-18;Critique ≤15 j ou dérogation;"28 jours ; Ouverte ; aucune dérogation";Écart;DSI/Applications
+E06;SRV-01;Échantillon configuration;2026-12-16;Profil retenu conforme;Conforme au profil fictif;OK;DSI
+E06;SRV-02;Échantillon configuration;2026-12-16;Profil retenu conforme;Conforme au profil fictif;OK;DSI
+E06;SRV-03;Échantillon configuration;2026-12-16;Profil retenu conforme;Conforme au profil fictif;OK;DSI
+E06;SRV-04;Échantillon configuration;2026-12-16;Profil retenu conforme;Conforme au profil fictif;OK;DSI
+E06;SRV-05;Échantillon configuration;2026-12-16;Profil retenu conforme;Conforme au profil fictif;OK;DSI
+E07;BKP-12-12;Journal sauvegardes;2026-12-12;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;BKP-12-13;Journal sauvegardes;2026-12-13;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;BKP-12-14;Journal sauvegardes;2026-12-14;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;BKP-12-15;Journal sauvegardes;2026-12-15;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;BKP-12-16;Journal sauvegardes;2026-12-16;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;BKP-12-17;Journal sauvegardes;2026-12-17;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;BKP-12-18;Journal sauvegardes;2026-12-18;Sauvegarde quotidienne réussie;Job réussi;OK;DSI/Exploitation
+E07;RESTORE-T4;Registre restauration;2026-12-18;Test T4 avant 15/12;"Aucun test inscrit ; owner confirme non réalisé";Écart;DSI/Exploitation
+E08;Portail;Export sources SIEM;2026-12-18;Source active;Active;OK;RSSI
+E08;API;Export sources SIEM;2026-12-18;Source active;Active;OK;RSSI
+E08;AD;Export sources SIEM;2026-12-18;Source active;Active;OK;RSSI
+E08;Pare-feu;Export sources SIEM;2026-12-18;Source active;Active;OK;RSSI
+E08;Base de données;Export sources SIEM;2026-12-18;Source active;Absente;Écart;RSSI
+E09;ALERT-01;Échantillon tickets;2026-12-01/18;Qualification et suivi;Ticket avec résultat et responsable;OK;SOC
+E09;ALERT-02;Échantillon tickets;2026-12-01/18;Qualification et suivi;Ticket avec résultat et responsable;OK;SOC
+E09;ALERT-03;Échantillon tickets;2026-12-01/18;Qualification et suivi;Ticket avec résultat et responsable;OK;SOC
+E10;Internet-portail;Tests de flux simulés;2026-12-16;Autoriser HTTPS;Autorisé;OK;DSI/Réseau
+E10;Portail-DB;Tests de flux simulés;2026-12-16;Autoriser flux applicatif;Autorisé;OK;DSI/Réseau
+E10;Internet-DB;Tests de flux simulés;2026-12-16;Refuser;Refusé;OK;DSI/Réseau
+E10;Poste agent-admin cloud;Tests de flux simulés;2026-12-16;Refuser;Refusé;OK;DSI/Réseau
+E11;HTTPS;Contrôle configuration;2026-12-16;TLS actif;HTTPS activé (configuration fictive);OK;DSI
+E11;DB-at-rest;Contrôle configuration;2026-12-16;Chiffrement stockage;Chiffrement actif (configuration fictive);OK;DSI
+E12;CHG-01;Échantillon changements;2026-11/12;Approbation avant production;Approbation préalable;OK;Change Manager
+E12;CHG-02;Échantillon changements;2026-11/12;Approbation avant production;Approbation préalable;OK;Change Manager
+E12;CHG-03;Échantillon changements;2026-11/12;Approbation avant production;Approbation préalable;OK;Change Manager
+E12;CHG-04;Échantillon changements;2026-11/12;Approbation avant production;Approbation préalable;OK;Change Manager
+E12;CHG-05;Échantillon changements;2026-11/12;Approbation avant production;Approbation préalable;OK;Change Manager
+E12;CHG-06;Échantillon changements;2026-11/12;Approbation avant production;Approbation préalable;OK;Change Manager
+E12;CHG-07;Échantillon changements;2026-11/12;Approbation avant production;Aucune approbation ni dérogation;Écart;Change Manager
+E12;CHG-08;Échantillon changements;2026-11/12;Approbation avant production;Aucune approbation ni dérogation;Écart;Change Manager
+E13;CONTRAT-CLOUD;Contrat;2026;Contrat disponible;Contrat présent dans le cas;OK;Achats
+E13;REVUE-2026;Registre tiers / entretien;2026-12-18;Revue annuelle avant 15/12;Revue non effectuée, confirmé dans entretien simulé;Écart;Achats
+E14;Demandes acceptées;Registre traitements;2026-12-18;"Durée validée ; formalités qualifiées";Durée documentée dans le cas;OK;Conformité
+E14;Demandes non retenues;Registre traitements;2026-12-18;"Durée validée ; formalités qualifiées";"Durée non validée ; formalités à qualifier";Écart;Conformité
+E14;Logs portail;Registre traitements;2026-12-18;"Durée validée ; formalités qualifiées";Durée documentée dans le cas;OK;Conformité
+E15;BIA/RTO/RPO;Registre continuité / entretien;2026-12-18;Validé/réalisé avant 15/12;Brouillon non validé;Écart;DSI/Métier
+E15;PRA;Registre continuité / entretien;2026-12-18;Validé/réalisé avant 15/12;Brouillon non validé;Écart;DSI/Métier
+E15;Exercice;Registre continuité / entretien;2026-12-18;Validé/réalisé avant 15/12;Exercice non réalisé, confirmé dans entretien simulé;Écart;DSI/Métier

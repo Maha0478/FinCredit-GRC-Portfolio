@@ -1,0 +1,5 @@
+﻿Criticité;Classe;Interprétation;Décision
+1;Faible;Tous les critères DIC au niveau 1;Protection standard
+2;Modérée;Au moins un critère 2 et aucun supérieur;Protection adaptée
+3;Élevée;Au moins un critère 3 et aucun à 4;Contrôles renforcés à évaluer
+4;Critique;Au moins un critère DIC au niveau 4;Attention prioritaire dans l’analyse de risques

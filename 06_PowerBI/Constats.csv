@@ -1,0 +1,8 @@
+﻿ID;Titre;Priorite;Description
+NC01;Habilitations et MFA insuffisants;Élevée;3 comptes privilégiés sans revue et 4 sans MFA/dérogation.
+NC02;Reprise non démontrée;Critique;"Sauvegardes présentes, mais test trimestriel absent ; BIA/PRA non validés et exercice non réalisé."
+NC03;Correctifs critiques hors délai;Élevée;2 vulnérabilités critiques ouvertes au-delà du délai interne de 15 jours.
+NC04;Collecte des logs incomplète;Élevée;"La source DB manque dans le SIEM ; 4 sources sur 5 actives."
+NC05;Revue prestataire non réalisée;Élevée;Aucune revue annuelle de sécurité du prestataire cloud, absence confirmée.
+NC06;Durée de conservation non validée;Élevée;"Durée de conservation manquante pour les dossiers non retenus ; formalités à qualifier."
+NC07;Changements non approuvés;Modérée;2 changements sur 8 sans approbation préalable ni exception documentée.

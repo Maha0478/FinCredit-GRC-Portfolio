@@ -1,0 +1,11 @@
+﻿ID;RisqueID;ConstatID;Libelle;Owner;Echeance;Statut
+A01;R01;NC02;Isoler une copie de sauvegarde et organiser un test de restauration du portail.;DSI / exploitation;2027-01-17;À faire
+A02;R02;NC01;Étendre le MFA à tous les comptes administrateurs, avec exceptions formalisées et approuvées.;DSI / IAM;2027-01-02;À faire
+A03;R03;NC01;Revoir les 12 comptes privilégiés, retirer les droits injustifiés et formaliser la revue trimestrielle.;DSI / IAM + crédit;2027-01-02;À faire
+A04;R04;NC05;Réaliser la revue SSI du prestataire cloud et encadrer contractuellement accès, incidents et sortie.;Achats / RSSI;2027-01-17;À faire
+A05;R05;NC03;Traiter les 2 vulnérabilités critiques hors SLA et instaurer un suivi de l’exposition.;DSI / applications;2027-01-02;À faire
+A06;R06;NC02;Valider BIA, objectifs RTO/RPO et plan de reprise cloud, puis réaliser un exercice.;DSI / métier;2027-02-01;À faire
+A07;R07;NC04;Intégrer les journaux DB au SIEM, restreindre l’accès et définir conservation/contrôle d’intégrité.;RSSI / exploitation;2027-01-17;À faire
+A08;R08;NC02;Exécuter un test de restauration des dossiers et instaurer un calendrier trimestriel.;DSI / DBA;2027-01-17;À faire
+A09;R09;NC06;Valider la durée de conservation par traitement et mettre à jour registre, mécanisme de purge et formalités à qualifier.;Conformité / métier;2027-02-01;À faire
+A10;R10;NC07;"Imposer l’approbation et les tests avant chaque mise en production ; encadrer les changements urgents.";DSI / Change Manager;2027-01-17;À faire

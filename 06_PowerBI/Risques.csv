@@ -1,0 +1,11 @@
+﻿ID;Nature;VM;ER;Titre;Owner;G_Inherent;V_Inherent;Score_Inherent;G_Actuel;V_Actuel;Score_Actuel;Classe_Actuelle;G_Cible;V_Cible;Score_Cible;Classe_Cible;ActionID
+R01;EBIOS ciblé;VM01;ER01;Indisponibilité du portail par ransomware;Responsable crédit;4;4;16;4;3;12;Critique;4;1;4;Modéré;A01
+R02;EBIOS ciblé;VM02;ER02;Divulgation via compte privilégié;Responsable crédit;4;4;16;4;3;12;Critique;4;1;4;Modéré;A02
+R03;EBIOS ciblé;VM03;ER03;Fraude sur décision de crédit;Responsable crédit;4;3;12;4;2;8;Élevé;4;1;4;Modéré;A03
+R04;EBIOS ciblé;VM02;ER02;Fuite via prestataire cloud;Responsable crédit;4;3;12;4;2;8;Élevé;4;1;4;Modéré;A04
+R05;EBIOS ciblé;VM02;ER02;Exposition par vulnérabilité applicative;Responsable crédit;4;4;16;4;3;12;Critique;4;1;4;Modéré;A05
+R06;Socle / accidentel;VM01;ER01;Interruption du service cloud;Responsable crédit;4;3;12;4;2;8;Élevé;3;2;6;Modéré;A06
+R07;EBIOS ciblé;VM04;ER04;Altération ou absence de traces;Responsable crédit / RSSI;4;3;12;4;2;8;Élevé;4;1;4;Modéré;A07
+R08;Socle / accidentel;VM02;ER05;Perte de dossiers sans restauration fiable;Responsable crédit;4;3;12;4;2;8;Élevé;4;1;4;Modéré;A08
+R09;Socle / conformité;VM02;ER06;Conservation excessive de dossiers;Responsable crédit;3;4;12;3;3;9;Élevé;3;1;3;Faible;A09
+R10;Socle / accidentel;VM01;ER01;Perturbation du portail après changement;Responsable crédit;3;3;9;3;2;6;Modéré;3;1;3;Faible;A10

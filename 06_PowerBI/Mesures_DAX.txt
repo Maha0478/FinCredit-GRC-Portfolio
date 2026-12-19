@@ -1,0 +1,54 @@
+-- Mesures DAX du projet source PBIP FinCredit (cas fictif au 18/12/2026).
+-- Ces mesures existent déjà dans le rapport ; les recopier uniquement en cas de reconstruction.
+-- Le fichier PBIX contient un modèle importé, dont le rendu a été vérifié via les captures fournies.
+
+-- Table : Risques
+Risques identifiés = COALESCE(COUNTROWS(Risques), 0)
+
+-- Table : Risques
+Risques hors seuil = COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(Risques[Score_Actuel] > 6)), 0)
+
+-- Table : Risques
+Risques critiques = COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(Risques[Classe_Actuelle] = "Critique")), 0)
+
+-- Table : Risques
+Cibles hors seuil = COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(Risques[Score_Cible] > 6)), 0)
+
+-- Table : Risques
+Actuel = COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(TREATAS(VALUES(Niveaux[Niveau]), Risques[Classe_Actuelle]))), 0)
+
+-- Table : Risques
+Cible estimée = COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(TREATAS(VALUES(Niveaux[Niveau]), Risques[Classe_Cible]))), 0)
+
+-- Table : Risques
+Score actuel moyen = AVERAGE(Risques[Score_Actuel])
+
+-- Table : Risques
+Couleur matrice = VAR G = SELECTEDVALUE(Gravite[Gravité]) VAR V = SELECTEDVALUE(Vraisemblance[Vraisemblance]) VAR S = G * V RETURN IF(ISBLANK(G) || ISBLANK(V), "#FFFFFF", SWITCH(TRUE(), S <= 3, "#DAF2E6", S <= 6, "#FFF2CC", S <= 9, "#FCE0C0", "#F6CAD0"))
+
+-- Table : Controles
+Contrôles testés = COALESCE(CALCULATE(COUNTROWS(Controles), KEEPFILTERS(Controles[Statut] IN {"Conforme", "Partiel", "Non démontré"})), 0)
+
+-- Table : Controles
+Contrôles conformes = COALESCE(CALCULATE(COUNTROWS(Controles), KEEPFILTERS(Controles[Statut] = "Conforme")), 0)
+
+-- Table : Controles
+Taux conformité ciblé = DIVIDE([Contrôles conformes], [Contrôles testés], 0)
+
+-- Table : Constats
+Constats d’audit = COALESCE(COUNTROWS(Constats), 0)
+
+-- Table : Constats
+Constats critiques = COALESCE(CALCULATE(COUNTROWS(Constats), KEEPFILTERS(Constats[Priorite] = "Critique")), 0)
+
+-- Table : Actions
+Actions proposées = COALESCE(COUNTROWS(Actions), 0)
+
+-- Table : Actions
+Actions ouvertes = COALESCE(CALCULATE(COUNTROWS(Actions), KEEPFILTERS(Actions[Statut] <> "Clôturée")), 0)
+
+-- Table : Actions
+Actions clôturées = COALESCE(CALCULATE(COUNTROWS(Actions), KEEPFILTERS(Actions[Statut] = "Clôturée")), 0)
+
+-- Table : Actions
+Actions en retard = COALESCE(CALCULATE(COUNTROWS(Actions), KEEPFILTERS(Actions[Statut] <> "Clôturée"), KEEPFILTERS(Actions[Echeance] < DATE(2026,12,18))), 0)

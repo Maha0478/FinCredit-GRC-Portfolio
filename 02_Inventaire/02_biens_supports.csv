@@ -1,0 +1,11 @@
+﻿ID;Actif;Type;Propriétaire proposé;Justification des besoins DIC;Disponibilité (D);Intégrité (I);Confidentialité (C);Criticité;Classe
+BS01;Portail web et API crédit;Application;DSI / équipe applications;"D : réception bloquée ; I : demandes altérées ; C : données exposées lors du traitement.";4;4;4;4;Critique
+BS02;Base de données et stockage dossiers;Données / stockage;DSI / DBA;"D : agents privés des dossiers ; I : modification non autorisée ; C : fuite des pièces clients.";3;4;4;4;Critique
+BS03;Active Directory et identités;Identité / infrastructure;DSI / IAM;"D : accès agents empêché ; I : privilèges altérés ; C : comptes ou secrets compromis.";3;4;4;4;Critique
+BS04;Postes des agents de crédit;Matériel / logiciel;DSI / support poste;"D : instruction perturbée ; I : saisie altérée ; C : accès limité aux dossiers attribués (hypothèse à vérifier).";3;3;3;3;Élevée
+BS05;Hébergement cloud;Service externalisé;DSI / prestataire cloud;"D : indisponibilité portail et base ; I : configuration ou données altérées ; C : fuite des ressources hébergées.";4;4;4;4;Critique
+BS06;Réseau, pare-feu et accès distants;Infrastructure;DSI / réseau;"D : flux de crédit interrompus ; I : règles ou flux modifiés ; C : exposition des communications.";4;3;3;4;Critique
+BS07;Sauvegardes et restauration;Service IT;DSI / exploitation;"D : reprise impossible ou tardive ; I : copies corrompues ; C : copie de dossiers exfiltrée.";3;4;4;4;Critique
+BS08;Collecte et conservation des journaux;Service IT;RSSI / exploitation;"D : perte de visibilité ; I : traces altérées ; C : données ou identifiants exposés dans les logs.";3;4;3;4;Critique
+BS09;Agents et responsables crédit;Personnel;Responsable crédit;"D : retard par manque de personnel ; I : erreurs ou abus lors de la décision ; C : fuite humaine de données.";3;4;4;4;Critique
+BS10;Connectivité télécom du siège;Service externalisé;DSI / fournisseur télécom;"D : agents du siège ralentis, portail cloud indépendant ; I/C : transport des flux, protégés par HTTPS (hypothèse).";3;2;2;3;Élevée

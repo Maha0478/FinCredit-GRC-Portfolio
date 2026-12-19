@@ -1,0 +1,5 @@
+﻿Niveau;Disponibilité (D);Intégrité (I);Confidentialité (C)
+1;Mineur : interruption tolérable avec peu d’impact;Erreur facilement réversible, peu conséquente;"Information peu sensible ; impact limité"
+2;Modéré : activité ralentie, solution de contournement disponible;"Correction nécessaire ; impact limité sur le traitement";"Divulgation interne limitée ; impact mesurable"
+3;Élevé : service important perturbé, pertes ou retards significatifs;"Erreur ou fraude significative ; décision affectée";"Fuite d’informations sensibles ; préjudice important"
+4;Critique : processus essentiel indisponible, impacts majeurs;Altération grave, décision fausse ou fraude majeure;Divulgation grave de données clients ou secrets critiques

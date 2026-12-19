@@ -1,0 +1,5 @@
+﻿ID;Actif;Type;Propriétaire proposé;Justification des besoins DIC;Disponibilité (D);Intégrité (I);Confidentialité (C);Criticité;Classe
+VM01;Réception des demandes de crédit;Processus;Responsable crédit;"D : interruption du dépôt ; I : dossiers incomplets ou altérés ; C : exposition des demandes.";4;3;3;4;Critique
+VM02;Dossiers et justificatifs clients;Information;Responsable crédit;"D : accès aux dossiers retardé ; I : falsification des pièces ; C : divulgation d’informations personnelles sensibles.";3;4;4;4;Critique
+VM03;Instruction et décision de crédit;Processus;Responsable crédit;"D : retard de traitement ; I : décision non autorisée ou erronée ; C : divulgation des résultats.";3;4;3;4;Critique
+VM04;Traçabilité des dossiers et décisions;Information;Responsable crédit / RSSI;"D : difficultés d’enquête ; I : perte ou altération des traces ; C : exposition des données présentes dans les journaux.";3;4;3;4;Critique

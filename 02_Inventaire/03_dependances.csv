@@ -1,0 +1,27 @@
+﻿ID valeur métier;Valeur métier;ID bien support;Bien support;Dépendance fonctionnelle
+VM01;Réception des demandes de crédit;BS01;Portail web et API crédit;Collecte et transmission des demandes
+VM01;Réception des demandes de crédit;BS02;Base de données et stockage dossiers;Enregistrement des demandes
+VM01;Réception des demandes de crédit;BS05;Hébergement cloud;Hébergement du portail et des services
+VM01;Réception des demandes de crédit;BS06;Réseau, pare-feu et accès distants;Filtrage et communication
+VM02;Dossiers et justificatifs clients;BS01;Portail web et API crédit;Collecte et accès aux dossiers
+VM02;Dossiers et justificatifs clients;BS02;Base de données et stockage dossiers;Stockage des dossiers et documents
+VM02;Dossiers et justificatifs clients;BS03;Active Directory et identités;Authentification et habilitation
+VM02;Dossiers et justificatifs clients;BS04;Postes des agents de crédit;Consultation des dossiers par les agents
+VM02;Dossiers et justificatifs clients;BS05;Hébergement cloud;Hébergement des données
+VM02;Dossiers et justificatifs clients;BS06;Réseau, pare-feu et accès distants;Protection des flux
+VM02;Dossiers et justificatifs clients;BS07;Sauvegardes et restauration;Restauration des dossiers
+VM02;Dossiers et justificatifs clients;BS09;Agents et responsables crédit;Traitement des justificatifs
+VM03;Instruction et décision de crédit;BS02;Base de données et stockage dossiers;Données utilisées pour décider
+VM03;Instruction et décision de crédit;BS03;Active Directory et identités;Accès des décideurs
+VM03;Instruction et décision de crédit;BS04;Postes des agents de crédit;Instruction sur les postes
+VM03;Instruction et décision de crédit;BS05;Hébergement cloud;Disponibilité du service applicatif
+VM03;Instruction et décision de crédit;BS06;Réseau, pare-feu et accès distants;Accès interne et distant
+VM03;Instruction et décision de crédit;BS07;Sauvegardes et restauration;Reprise après interruption
+VM03;Instruction et décision de crédit;BS09;Agents et responsables crédit;Analyse et décision
+VM03;Instruction et décision de crédit;BS10;Connectivité télécom du siège;Connectivité des services distants
+VM04;Traçabilité des dossiers et décisions;BS01;Portail web et API crédit;Génération de traces du portail
+VM04;Traçabilité des dossiers et décisions;BS02;Base de données et stockage dossiers;Historique des dossiers
+VM04;Traçabilité des dossiers et décisions;BS03;Active Directory et identités;Traces d'authentification
+VM04;Traçabilité des dossiers et décisions;BS07;Sauvegardes et restauration;Préservation et restauration des historiques
+VM04;Traçabilité des dossiers et décisions;BS08;Collecte et conservation des journaux;Collecte et conservation des événements
+VM04;Traçabilité des dossiers et décisions;BS09;Agents et responsables crédit;Traçabilité des actes métier

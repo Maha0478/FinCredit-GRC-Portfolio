@@ -1,0 +1,734 @@
+{
+  "name": "FinCredit_GRC",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "fr-FR",
+    "sourceQueryCulture": "fr-FR",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Risques",
+        "lineageTag": "cadc6cd5-eb29-516f-93ec-e99ffe515c80",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "string",
+            "sourceColumn": "ID",
+            "summarizeBy": "none",
+            "lineageTag": "52119f0c-12b6-5498-a375-3d875c17421e"
+          },
+          {
+            "name": "Nature",
+            "dataType": "string",
+            "sourceColumn": "Nature",
+            "summarizeBy": "none",
+            "lineageTag": "20bb3dbc-c0f6-5850-a62f-cce028727245"
+          },
+          {
+            "name": "VM",
+            "dataType": "string",
+            "sourceColumn": "VM",
+            "summarizeBy": "none",
+            "lineageTag": "bd8b454c-78c5-58d3-b7f2-9ab7ac8d5dda"
+          },
+          {
+            "name": "ER",
+            "dataType": "string",
+            "sourceColumn": "ER",
+            "summarizeBy": "none",
+            "lineageTag": "8b73fac5-2974-5601-8c24-bded01a5451a"
+          },
+          {
+            "name": "Titre",
+            "dataType": "string",
+            "sourceColumn": "Titre",
+            "summarizeBy": "none",
+            "lineageTag": "009adc62-2bcc-59f5-ab55-05b23e5bb6bd"
+          },
+          {
+            "name": "Owner",
+            "dataType": "string",
+            "sourceColumn": "Owner",
+            "summarizeBy": "none",
+            "lineageTag": "bde16767-32d5-5a83-b0f1-a90491fc496f"
+          },
+          {
+            "name": "G_Inherent",
+            "dataType": "int64",
+            "sourceColumn": "G_Inherent",
+            "summarizeBy": "none",
+            "lineageTag": "d44a66c9-0974-51f9-8d0d-39bc5081d204",
+            "formatString": "0"
+          },
+          {
+            "name": "V_Inherent",
+            "dataType": "int64",
+            "sourceColumn": "V_Inherent",
+            "summarizeBy": "none",
+            "lineageTag": "677b6517-d055-5aaa-852a-cabc63cf775d",
+            "formatString": "0"
+          },
+          {
+            "name": "Score_Inherent",
+            "dataType": "int64",
+            "sourceColumn": "Score_Inherent",
+            "summarizeBy": "none",
+            "lineageTag": "e79624dc-6e4b-5e2c-a753-4dc613b8ff7f",
+            "formatString": "0"
+          },
+          {
+            "name": "G_Actuel",
+            "dataType": "int64",
+            "sourceColumn": "G_Actuel",
+            "summarizeBy": "none",
+            "lineageTag": "586a39b9-bc09-5970-8156-fbb4bdd9679a",
+            "formatString": "0"
+          },
+          {
+            "name": "V_Actuel",
+            "dataType": "int64",
+            "sourceColumn": "V_Actuel",
+            "summarizeBy": "none",
+            "lineageTag": "cbb8cb17-ff4c-5895-ad7c-c4198a87a44b",
+            "formatString": "0"
+          },
+          {
+            "name": "Score_Actuel",
+            "dataType": "int64",
+            "sourceColumn": "Score_Actuel",
+            "summarizeBy": "none",
+            "lineageTag": "842515cc-b0f1-58b5-ae0d-a3f2150b1684",
+            "formatString": "0"
+          },
+          {
+            "name": "Classe_Actuelle",
+            "dataType": "string",
+            "sourceColumn": "Classe_Actuelle",
+            "summarizeBy": "none",
+            "lineageTag": "91365876-0201-520a-8633-478071750db3",
+            "sortByColumn": "Classe_Actuelle_Ordre"
+          },
+          {
+            "name": "G_Cible",
+            "dataType": "int64",
+            "sourceColumn": "G_Cible",
+            "summarizeBy": "none",
+            "lineageTag": "d2ac9b0d-7f63-5be3-8510-eb099685d888",
+            "formatString": "0"
+          },
+          {
+            "name": "V_Cible",
+            "dataType": "int64",
+            "sourceColumn": "V_Cible",
+            "summarizeBy": "none",
+            "lineageTag": "da47511d-1c71-5aad-af1f-9d57ea6186ef",
+            "formatString": "0"
+          },
+          {
+            "name": "Score_Cible",
+            "dataType": "int64",
+            "sourceColumn": "Score_Cible",
+            "summarizeBy": "none",
+            "lineageTag": "06c8b80e-eef0-502e-b448-8c2436249910",
+            "formatString": "0"
+          },
+          {
+            "name": "Classe_Cible",
+            "dataType": "string",
+            "sourceColumn": "Classe_Cible",
+            "summarizeBy": "none",
+            "lineageTag": "8e9f0031-0e11-5c28-bc63-e3ee9ed95bbf",
+            "sortByColumn": "Classe_Cible_Ordre"
+          },
+          {
+            "name": "ActionID",
+            "dataType": "string",
+            "sourceColumn": "ActionID",
+            "summarizeBy": "none",
+            "lineageTag": "84ef79c3-2ce7-57bc-b5b3-5f2e82e3c91a"
+          },
+          {
+            "name": "Classe_Actuelle_Ordre",
+            "dataType": "int64",
+            "sourceColumn": "Classe_Actuelle_Ordre",
+            "summarizeBy": "none",
+            "lineageTag": "ccb1e5f7-e318-539d-bdd9-767562c60ccc",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Classe_Cible_Ordre",
+            "dataType": "int64",
+            "sourceColumn": "Classe_Cible_Ordre",
+            "summarizeBy": "none",
+            "lineageTag": "f353acce-2cf4-58d2-88d1-569ee2dbb85a",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Risques",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"ID\", \"Nature\", \"VM\", \"ER\", \"Titre\", \"Owner\", \"G_Inherent\", \"V_Inherent\", \"Score_Inherent\", \"G_Actuel\", \"V_Actuel\", \"Score_Actuel\", \"Classe_Actuelle\", \"G_Cible\", \"V_Cible\", \"Score_Cible\", \"Classe_Cible\", \"ActionID\", \"Classe_Actuelle_Ordre\", \"Classe_Cible_Ordre\"}, {",
+                "        {\"R01\", \"EBIOS ciblé\", \"VM01\", \"ER01\", \"Indisponibilité du portail par ransomware\", \"Responsable crédit\", 4, 4, 16, 4, 3, 12, \"Critique\", 4, 1, 4, \"Modéré\", \"A01\", 4, 2},",
+                "        {\"R02\", \"EBIOS ciblé\", \"VM02\", \"ER02\", \"Divulgation via compte privilégié\", \"Responsable crédit\", 4, 4, 16, 4, 3, 12, \"Critique\", 4, 1, 4, \"Modéré\", \"A02\", 4, 2},",
+                "        {\"R03\", \"EBIOS ciblé\", \"VM03\", \"ER03\", \"Fraude sur décision de crédit\", \"Responsable crédit\", 4, 3, 12, 4, 2, 8, \"Élevé\", 4, 1, 4, \"Modéré\", \"A03\", 3, 2},",
+                "        {\"R04\", \"EBIOS ciblé\", \"VM02\", \"ER02\", \"Fuite via prestataire cloud\", \"Responsable crédit\", 4, 3, 12, 4, 2, 8, \"Élevé\", 4, 1, 4, \"Modéré\", \"A04\", 3, 2},",
+                "        {\"R05\", \"EBIOS ciblé\", \"VM02\", \"ER02\", \"Exposition par vulnérabilité applicative\", \"Responsable crédit\", 4, 4, 16, 4, 3, 12, \"Critique\", 4, 1, 4, \"Modéré\", \"A05\", 4, 2},",
+                "        {\"R06\", \"Socle / accidentel\", \"VM01\", \"ER01\", \"Interruption du service cloud\", \"Responsable crédit\", 4, 3, 12, 4, 2, 8, \"Élevé\", 3, 2, 6, \"Modéré\", \"A06\", 3, 2},",
+                "        {\"R07\", \"EBIOS ciblé\", \"VM04\", \"ER04\", \"Altération ou absence de traces\", \"Responsable crédit / RSSI\", 4, 3, 12, 4, 2, 8, \"Élevé\", 4, 1, 4, \"Modéré\", \"A07\", 3, 2},",
+                "        {\"R08\", \"Socle / accidentel\", \"VM02\", \"ER05\", \"Perte de dossiers sans restauration fiable\", \"Responsable crédit\", 4, 3, 12, 4, 2, 8, \"Élevé\", 4, 1, 4, \"Modéré\", \"A08\", 3, 2},",
+                "        {\"R09\", \"Socle / conformité\", \"VM02\", \"ER06\", \"Conservation excessive de dossiers\", \"Responsable crédit\", 3, 4, 12, 3, 3, 9, \"Élevé\", 3, 1, 3, \"Faible\", \"A09\", 3, 1},",
+                "        {\"R10\", \"Socle / accidentel\", \"VM01\", \"ER01\", \"Perturbation du portail après changement\", \"Responsable crédit\", 3, 3, 9, 3, 2, 6, \"Modéré\", 3, 1, 3, \"Faible\", \"A10\", 2, 1}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"ID\", type text}, {\"Nature\", type text}, {\"VM\", type text}, {\"ER\", type text}, {\"Titre\", type text}, {\"Owner\", type text}, {\"G_Inherent\", Int64.Type}, {\"V_Inherent\", Int64.Type}, {\"Score_Inherent\", Int64.Type}, {\"G_Actuel\", Int64.Type}, {\"V_Actuel\", Int64.Type}, {\"Score_Actuel\", Int64.Type}, {\"Classe_Actuelle\", type text}, {\"G_Cible\", Int64.Type}, {\"V_Cible\", Int64.Type}, {\"Score_Cible\", Int64.Type}, {\"Classe_Cible\", type text}, {\"ActionID\", type text}, {\"Classe_Actuelle_Ordre\", Int64.Type}, {\"Classe_Cible_Ordre\", Int64.Type}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Risques identifiés",
+            "expression": "COALESCE(COUNTROWS(Risques), 0)",
+            "lineageTag": "af552ff5-eb70-5aee-9067-4a8e903acd15",
+            "formatString": "0"
+          },
+          {
+            "name": "Risques hors seuil",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(Risques[Score_Actuel] > 6)), 0)",
+            "lineageTag": "c25a46f7-81c3-520f-b0f6-59a287a6e0f4",
+            "formatString": "0",
+            "description": "Seuil fixé à 6 dans le cas fictif."
+          },
+          {
+            "name": "Risques critiques",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(Risques[Classe_Actuelle] = \"Critique\")), 0)",
+            "lineageTag": "81a36bcc-1c46-5894-9a2a-9a1ac47c5210",
+            "formatString": "0"
+          },
+          {
+            "name": "Cibles hors seuil",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(Risques[Score_Cible] > 6)), 0)",
+            "lineageTag": "54b037b3-7e3e-580a-b8cc-2e8678f7b09c",
+            "formatString": "0",
+            "description": "Estimation après traitement, non un résultat constaté."
+          },
+          {
+            "name": "Actuel",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(TREATAS(VALUES(Niveaux[Niveau]), Risques[Classe_Actuelle]))), 0)",
+            "lineageTag": "368756d0-e02e-5f7f-971f-c38311c0483a",
+            "formatString": "0"
+          },
+          {
+            "name": "Cible estimée",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Risques), KEEPFILTERS(TREATAS(VALUES(Niveaux[Niveau]), Risques[Classe_Cible]))), 0)",
+            "lineageTag": "c898389a-c823-5645-81b6-399f4590d0fa",
+            "formatString": "0"
+          },
+          {
+            "name": "Score actuel moyen",
+            "expression": "AVERAGE(Risques[Score_Actuel])",
+            "lineageTag": "cdff5793-52b9-5b91-9805-e9490adacff3",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Couleur matrice",
+            "expression": "VAR G = SELECTEDVALUE(Gravite[Gravité]) VAR V = SELECTEDVALUE(Vraisemblance[Vraisemblance]) VAR S = G * V RETURN IF(ISBLANK(G) || ISBLANK(V), \"#FFFFFF\", SWITCH(TRUE(), S <= 3, \"#DAF2E6\", S <= 6, \"#FFF2CC\", S <= 9, \"#FCE0C0\", \"#F6CAD0\"))",
+            "lineageTag": "99e535ba-8f5d-563e-8482-47a2ac515187"
+          }
+        ]
+      },
+      {
+        "name": "Controles",
+        "lineageTag": "f67880f5-e9ac-55f3-8102-6d1516a318b8",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "string",
+            "sourceColumn": "ID",
+            "summarizeBy": "none",
+            "lineageTag": "2e5560ee-3c84-515b-963b-39c2aa1d4d85"
+          },
+          {
+            "name": "Reference",
+            "dataType": "string",
+            "sourceColumn": "Reference",
+            "summarizeBy": "none",
+            "lineageTag": "cda65283-24d9-5281-ac14-6af2e38d9987"
+          },
+          {
+            "name": "Titre",
+            "dataType": "string",
+            "sourceColumn": "Titre",
+            "summarizeBy": "none",
+            "lineageTag": "163e252d-64af-5ba6-93a9-ccf39890fc35"
+          },
+          {
+            "name": "Statut",
+            "dataType": "string",
+            "sourceColumn": "Statut",
+            "summarizeBy": "none",
+            "lineageTag": "42247776-c11f-5342-b044-4b39db7cbb3e",
+            "sortByColumn": "Statut_Ordre"
+          },
+          {
+            "name": "Constat",
+            "dataType": "string",
+            "sourceColumn": "Constat",
+            "summarizeBy": "none",
+            "lineageTag": "340cf93d-bb9c-5d6c-bf69-042329a9abd7"
+          },
+          {
+            "name": "Preuve",
+            "dataType": "string",
+            "sourceColumn": "Preuve",
+            "summarizeBy": "none",
+            "lineageTag": "300e0b5f-4793-53ef-81aa-6f9748ae4e2c"
+          },
+          {
+            "name": "Statut_Ordre",
+            "dataType": "int64",
+            "sourceColumn": "Statut_Ordre",
+            "summarizeBy": "none",
+            "lineageTag": "7ff6f344-ae9b-5d19-840b-fd372077735c",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Controles",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"ID\", \"Reference\", \"Titre\", \"Statut\", \"Constat\", \"Preuve\", \"Statut_Ordre\"}, {",
+                "        {\"C01\", \"A.5.1\", \"Politique SSI\", \"Conforme\", null, \"E01\", 1},",
+                "        {\"C02\", \"A.5.15\", \"Règles de contrôle d’accès\", \"Conforme\", null, \"E02\", 1},",
+                "        {\"C03\", \"A.5.18\", \"Revue des droits\", \"Partiel\", \"NC01\", \"E03\", 2},",
+                "        {\"C04\", \"A.8.5\", \"Authentification sécurisée\", \"Partiel\", \"NC01\", \"E04\", 2},",
+                "        {\"C05\", \"A.8.8\", \"Vulnérabilités techniques\", \"Partiel\", \"NC03\", \"E05\", 2},",
+                "        {\"C06\", \"A.8.9\", \"Configuration sécurisée\", \"Conforme\", null, \"E06\", 1},",
+                "        {\"C07\", \"A.8.13\", \"Sauvegarde et restauration\", \"Partiel\", \"NC02\", \"E07\", 2},",
+                "        {\"C08\", \"A.8.15\", \"Journalisation\", \"Partiel\", \"NC04\", \"E08\", 2},",
+                "        {\"C09\", \"A.8.16\", \"Surveillance\", \"Conforme\", null, \"E09\", 1},",
+                "        {\"C10\", \"A.8.20\", \"Sécurité réseau\", \"Conforme\", null, \"E10\", 1},",
+                "        {\"C11\", \"A.8.24\", \"Cryptographie\", \"Conforme\", null, \"E11\", 1},",
+                "        {\"C12\", \"A.8.32\", \"Gestion des changements\", \"Partiel\", \"NC07\", \"E12\", 2},",
+                "        {\"C13\", \"A.5.22\", \"Suivi des fournisseurs\", \"Non démontré\", \"NC05\", \"E13\", 3},",
+                "        {\"C14\", \"A.5.34\", \"Protection des données personnelles\", \"Partiel\", \"NC06\", \"E14\", 2},",
+                "        {\"C15\", \"A.5.30\", \"Préparation des TIC à la continuité\", \"Non démontré\", \"NC02\", \"E15\", 3}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"ID\", type text}, {\"Reference\", type text}, {\"Titre\", type text}, {\"Statut\", type text}, {\"Constat\", type text}, {\"Preuve\", type text}, {\"Statut_Ordre\", Int64.Type}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Contrôles testés",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Controles), KEEPFILTERS(Controles[Statut] IN {\"Conforme\", \"Partiel\", \"Non démontré\"})), 0)",
+            "lineageTag": "03d4937d-bb7c-57cf-b073-cfd8d7f8c078",
+            "formatString": "0"
+          },
+          {
+            "name": "Contrôles conformes",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Controles), KEEPFILTERS(Controles[Statut] = \"Conforme\")), 0)",
+            "lineageTag": "e728ef00-e600-5d0b-8a4b-671968f90dde",
+            "formatString": "0"
+          },
+          {
+            "name": "Taux conformité ciblé",
+            "expression": "DIVIDE([Contrôles conformes], [Contrôles testés], 0)",
+            "lineageTag": "2d77f6e7-af9b-508e-bbca-30455b9b0e06",
+            "formatString": "0%",
+            "description": "Contrôles conformes sur 15 mesures ciblées, pas un taux global ISO 27001."
+          }
+        ]
+      },
+      {
+        "name": "Constats",
+        "lineageTag": "9d0617cb-44ef-562a-a820-349b2f3d4900",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "string",
+            "sourceColumn": "ID",
+            "summarizeBy": "none",
+            "lineageTag": "60c48cb0-6265-56e7-a070-ecef03c06436"
+          },
+          {
+            "name": "Titre",
+            "dataType": "string",
+            "sourceColumn": "Titre",
+            "summarizeBy": "none",
+            "lineageTag": "10544766-79a1-5d60-85f4-0c84db486c38"
+          },
+          {
+            "name": "Priorite",
+            "dataType": "string",
+            "sourceColumn": "Priorite",
+            "summarizeBy": "none",
+            "lineageTag": "1c10b056-2e7f-5d90-834d-54fec5b0a9a4",
+            "sortByColumn": "Priorite_Ordre"
+          },
+          {
+            "name": "Description",
+            "dataType": "string",
+            "sourceColumn": "Description",
+            "summarizeBy": "none",
+            "lineageTag": "c29a145b-f93a-5e62-80e9-d995b7e80499"
+          },
+          {
+            "name": "Priorite_Ordre",
+            "dataType": "int64",
+            "sourceColumn": "Priorite_Ordre",
+            "summarizeBy": "none",
+            "lineageTag": "b9e2d585-7f88-5171-b889-ee0521bd91dd",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Constats",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"ID\", \"Titre\", \"Priorite\", \"Description\", \"Priorite_Ordre\"}, {",
+                "        {\"NC01\", \"Habilitations et MFA insuffisants\", \"Élevée\", \"3 comptes privilégiés sans revue et 4 sans MFA/dérogation.\", 3},",
+                "        {\"NC02\", \"Reprise non démontrée\", \"Critique\", \"Sauvegardes présentes, mais test trimestriel absent ; BIA/PRA non validés et exercice non réalisé.\", 4},",
+                "        {\"NC03\", \"Correctifs critiques hors délai\", \"Élevée\", \"2 vulnérabilités critiques ouvertes au-delà du délai interne de 15 jours.\", 3},",
+                "        {\"NC04\", \"Collecte des logs incomplète\", \"Élevée\", \"La source DB manque dans le SIEM ; 4 sources sur 5 actives.\", 3},",
+                "        {\"NC05\", \"Revue prestataire non réalisée\", \"Élevée\", \"Aucune revue annuelle de sécurité du prestataire cloud, absence confirmée.\", 3},",
+                "        {\"NC06\", \"Durée de conservation non validée\", \"Élevée\", \"Durée de conservation manquante pour les dossiers non retenus ; formalités à qualifier.\", 3},",
+                "        {\"NC07\", \"Changements non approuvés\", \"Modérée\", \"2 changements sur 8 sans approbation préalable ni exception documentée.\", 2}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"ID\", type text}, {\"Titre\", type text}, {\"Priorite\", type text}, {\"Description\", type text}, {\"Priorite_Ordre\", Int64.Type}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Constats d’audit",
+            "expression": "COALESCE(COUNTROWS(Constats), 0)",
+            "lineageTag": "fa2b010c-35d4-5c4f-8783-021dfa1e2d64",
+            "formatString": "0"
+          },
+          {
+            "name": "Constats critiques",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Constats), KEEPFILTERS(Constats[Priorite] = \"Critique\")), 0)",
+            "lineageTag": "1c61cd49-1516-5abd-8f4d-b8309653b199",
+            "formatString": "0"
+          }
+        ]
+      },
+      {
+        "name": "Actions",
+        "lineageTag": "616839c0-68c0-5e81-b1e2-b65ee72c448c",
+        "columns": [
+          {
+            "name": "ID",
+            "dataType": "string",
+            "sourceColumn": "ID",
+            "summarizeBy": "none",
+            "lineageTag": "1291d618-e022-5589-941f-ceca1388662f"
+          },
+          {
+            "name": "RisqueID",
+            "dataType": "string",
+            "sourceColumn": "RisqueID",
+            "summarizeBy": "none",
+            "lineageTag": "b3075f4b-24a1-557b-83e6-82604a81b02d"
+          },
+          {
+            "name": "ConstatID",
+            "dataType": "string",
+            "sourceColumn": "ConstatID",
+            "summarizeBy": "none",
+            "lineageTag": "0b65325c-0a7f-5fda-9f7f-6b1cb0df6495"
+          },
+          {
+            "name": "Libelle",
+            "dataType": "string",
+            "sourceColumn": "Libelle",
+            "summarizeBy": "none",
+            "lineageTag": "9bab77aa-ec8e-5544-8349-794f644aed61"
+          },
+          {
+            "name": "Owner",
+            "dataType": "string",
+            "sourceColumn": "Owner",
+            "summarizeBy": "none",
+            "lineageTag": "7d05711f-0cef-521e-978a-ea8f9f9e4849"
+          },
+          {
+            "name": "Echeance",
+            "dataType": "dateTime",
+            "sourceColumn": "Echeance",
+            "summarizeBy": "none",
+            "lineageTag": "29b6e972-0862-58ef-9874-d5bbc6bee622",
+            "formatString": "dd/MM/yyyy"
+          },
+          {
+            "name": "Statut",
+            "dataType": "string",
+            "sourceColumn": "Statut",
+            "summarizeBy": "none",
+            "lineageTag": "b8bf9d0f-161e-586d-9b4b-9664ab825a5e"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Actions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"ID\", \"RisqueID\", \"ConstatID\", \"Libelle\", \"Owner\", \"Echeance\", \"Statut\"}, {",
+                "        {\"A01\", \"R01\", \"NC02\", \"Isoler une copie de sauvegarde et organiser un test de restauration du portail.\", \"DSI / exploitation\", #date(2027, 1, 17), \"À faire\"},",
+                "        {\"A02\", \"R02\", \"NC01\", \"Étendre le MFA à tous les comptes administrateurs, avec exceptions formalisées et approuvées.\", \"DSI / IAM\", #date(2027, 1, 2), \"À faire\"},",
+                "        {\"A03\", \"R03\", \"NC01\", \"Revoir les 12 comptes privilégiés, retirer les droits injustifiés et formaliser la revue trimestrielle.\", \"DSI / IAM + crédit\", #date(2027, 1, 2), \"À faire\"},",
+                "        {\"A04\", \"R04\", \"NC05\", \"Réaliser la revue SSI du prestataire cloud et encadrer contractuellement accès, incidents et sortie.\", \"Achats / RSSI\", #date(2027, 1, 17), \"À faire\"},",
+                "        {\"A05\", \"R05\", \"NC03\", \"Traiter les 2 vulnérabilités critiques hors SLA et instaurer un suivi de l’exposition.\", \"DSI / applications\", #date(2027, 1, 2), \"À faire\"},",
+                "        {\"A06\", \"R06\", \"NC02\", \"Valider BIA, objectifs RTO/RPO et plan de reprise cloud, puis réaliser un exercice.\", \"DSI / métier\", #date(2027, 2, 1), \"À faire\"},",
+                "        {\"A07\", \"R07\", \"NC04\", \"Intégrer les journaux DB au SIEM, restreindre l’accès et définir conservation/contrôle d’intégrité.\", \"RSSI / exploitation\", #date(2027, 1, 17), \"À faire\"},",
+                "        {\"A08\", \"R08\", \"NC02\", \"Exécuter un test de restauration des dossiers et instaurer un calendrier trimestriel.\", \"DSI / DBA\", #date(2027, 1, 17), \"À faire\"},",
+                "        {\"A09\", \"R09\", \"NC06\", \"Valider la durée de conservation par traitement et mettre à jour registre, mécanisme de purge et formalités à qualifier.\", \"Conformité / métier\", #date(2027, 2, 1), \"À faire\"},",
+                "        {\"A10\", \"R10\", \"NC07\", \"Imposer l’approbation et les tests avant chaque mise en production ; encadrer les changements urgents.\", \"DSI / Change Manager\", #date(2027, 1, 17), \"À faire\"}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"ID\", type text}, {\"RisqueID\", type text}, {\"ConstatID\", type text}, {\"Libelle\", type text}, {\"Owner\", type text}, {\"Echeance\", type date}, {\"Statut\", type text}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Actions proposées",
+            "expression": "COALESCE(COUNTROWS(Actions), 0)",
+            "lineageTag": "2c81c1f0-1ff9-5b2a-9d2e-1d3de0c3b452",
+            "formatString": "0"
+          },
+          {
+            "name": "Actions ouvertes",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Actions), KEEPFILTERS(Actions[Statut] <> \"Clôturée\")), 0)",
+            "lineageTag": "a3dbd671-d235-5c24-a16d-1de0e05579da",
+            "formatString": "0"
+          },
+          {
+            "name": "Actions clôturées",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Actions), KEEPFILTERS(Actions[Statut] = \"Clôturée\")), 0)",
+            "lineageTag": "baa5d405-bf42-5fe4-b997-f5ffb4ec575e",
+            "formatString": "0"
+          },
+          {
+            "name": "Actions en retard",
+            "expression": "COALESCE(CALCULATE(COUNTROWS(Actions), KEEPFILTERS(Actions[Statut] <> \"Clôturée\"), KEEPFILTERS(Actions[Echeance] < DATE(2026,12,18))), 0)",
+            "lineageTag": "7a6bb143-f032-58d5-807a-77acc353482c",
+            "formatString": "0",
+            "description": "Situation au 18/12/2026."
+          }
+        ]
+      },
+      {
+        "name": "Gravite",
+        "lineageTag": "8506edb9-3d2b-5154-90b0-1c64cfcc3429",
+        "columns": [
+          {
+            "name": "Gravité",
+            "dataType": "int64",
+            "sourceColumn": "Gravité",
+            "summarizeBy": "none",
+            "lineageTag": "4e70817f-395b-5a48-9a0d-9ae7cefd240c",
+            "formatString": "0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Gravite",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"Gravité\"}, {",
+                "        {1},",
+                "        {2},",
+                "        {3},",
+                "        {4}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Gravité\", Int64.Type}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Vraisemblance",
+        "lineageTag": "ca9cd8c2-09ef-5fb1-a3fc-3acfdc212d57",
+        "columns": [
+          {
+            "name": "Vraisemblance",
+            "dataType": "int64",
+            "sourceColumn": "Vraisemblance",
+            "summarizeBy": "none",
+            "lineageTag": "dd7cf2fd-188f-5a25-a343-b272b4a489ec",
+            "formatString": "0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Vraisemblance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"Vraisemblance\"}, {",
+                "        {1},",
+                "        {2},",
+                "        {3},",
+                "        {4}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Vraisemblance\", Int64.Type}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Niveaux",
+        "lineageTag": "150b921b-15f6-5212-82b6-300ef2d20858",
+        "columns": [
+          {
+            "name": "Niveau",
+            "dataType": "string",
+            "sourceColumn": "Niveau",
+            "summarizeBy": "none",
+            "lineageTag": "2515ad97-d598-5470-bb7f-7bcdb1c633ae",
+            "sortByColumn": "Ordre"
+          },
+          {
+            "name": "Ordre",
+            "dataType": "int64",
+            "sourceColumn": "Ordre",
+            "summarizeBy": "none",
+            "lineageTag": "e54c9ffb-d477-56f1-ad68-6d05b019851f",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Niveaux",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table({\"Niveau\", \"Ordre\"}, {",
+                "        {\"Faible\", 1},",
+                "        {\"Modéré\", 2},",
+                "        {\"Élevé\", 3},",
+                "        {\"Critique\", 4}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Niveau\", type text}, {\"Ordre\", Int64.Type}}, \"fr-FR\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "3d1183b7-ffb0-577e-9ea0-0c365d4ec9bb",
+        "fromTable": "Actions",
+        "fromColumn": "RisqueID",
+        "toTable": "Risques",
+        "toColumn": "ID",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "f416af7b-a8ee-5dc4-911a-2319111d8f13",
+        "fromTable": "Actions",
+        "fromColumn": "ConstatID",
+        "toTable": "Constats",
+        "toColumn": "ID",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "53e8b0ba-1da3-5d20-906e-af8cec08e02d",
+        "fromTable": "Controles",
+        "fromColumn": "Constat",
+        "toTable": "Constats",
+        "toColumn": "ID",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "44ed82dc-5ece-519d-9752-5d64a5dee028",
+        "fromTable": "Risques",
+        "fromColumn": "G_Actuel",
+        "toTable": "Gravite",
+        "toColumn": "Gravité",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      },
+      {
+        "name": "dca5e912-6f45-5dce-9d13-43ccd39e2205",
+        "fromTable": "Risques",
+        "fromColumn": "V_Actuel",
+        "toTable": "Vraisemblance",
+        "toColumn": "Vraisemblance",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection",
+        "isActive": true
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Risques\", \"Controles\", \"Constats\", \"Actions\", \"Gravite\", \"Vraisemblance\", \"Niveaux\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
